@@ -1,0 +1,21 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#gameCanvas {
+    border: 1px solid black;
+}
+
+#score-draw {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#score-board {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
